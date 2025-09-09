@@ -1,0 +1,18 @@
+// src/main.tsx
+import React      from 'react';
+import { createRoot } from 'react-dom/client';
+import { Provider }  from 'react-redux';
+
+import App        from './App';
+import { store } from './store';
+
+import './index.css';       // ← make sure this is here, so Tailwind actually loads
+
+createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </React.StrictMode>
+);
+

@@ -1,0 +1,111 @@
+{
+    "hair": {
+      "Haircuts & Styling": [
+        { "name": "Women's Haircut & Style",   "duration": "60 min", "price": "$65+" },
+        { "name": "Men's Haircut & Style",     "duration": "60 min", "price": "$45+" },
+        { "name": "Children's Haircut",        "duration": "60 min", "price": "$35+" },
+        { "name": "Blowout & Style",           "duration": "60 min", "price": "$45+" },
+        { "name": "Special Occasion Style",    "duration": "60 min", "price": "$75+" }
+      ],
+      "Color Services": [
+        { "name": "Single Process Color",      "duration": "60 min", "price": "$75+" },
+        { "name": "Highlights (Partial)",      "duration": "60 min", "price": "$95+" },
+        { "name": "Highlights (Full)",         "duration": "60 min", "price": "$125+" },
+        { "name": "Balayage",                  "duration": "60 min", "price": "$150+" },
+        { "name": "Color Correction",          "duration": "60 min", "price": "Consultation Required" }
+      ],
+      "Treatments": [
+        { "name": "Deep Conditioning",         "duration": "60 min", "price": "$25+" },
+        { "name": "Keratin Treatment",         "duration": "60 min", "price": "$250+" },
+        { "name": "Brazilian Blowout",         "duration": "60 min", "price": "$200+" },
+        { "name": "Scalp Treatment",           "duration": "60 min", "price": "$45+" }
+      ]
+    },
+  
+    "skin": {
+      "Facial Treatments": [
+        { "name": "Signature Facial",          "duration": "60 min", "price": "$85" },
+        { "name": "Deep Cleansing Facial",     "duration": "60 min", "price": "$95" },
+        { "name": "Anti-Aging Facial",         "duration": "60 min", "price": "$115" },
+        { "name": "Hydrating Facial",          "duration": "60 min", "price": "$95" },
+        { "name": "Teen Facial",               "duration": "60 min", "price": "$75" }
+      ],
+      "Advanced Treatments": [
+        { "name": "Chemical Peel",             "duration": "60 min", "price": "$125+" },
+        { "name": "Microdermabrasion",         "duration": "60 min", "price": "$95" },
+        { "name": "LED Light Therapy",         "duration": "60 min", "price": "$75" },
+        { "name": "Oxygen Treatment",          "duration": "60 min", "price": "$85" }
+      ],
+      "Add-On Services": [
+        { "name": "Eye Treatment",             "duration": "60 min", "price": "$25" },
+        { "name": "Neck Treatment",            "duration": "60 min", "price": "$30" },
+        { "name": "Extractions",               "duration": "60 min", "price": "$20" },
+        { "name": "Mask Upgrade",              "duration": "60 min", "price": "$15" }
+      ]
+    },
+  
+    "nails": {
+      "Manicure Services": [
+        { "name": "Classic Manicure",          "duration": "60 min", "price": "$25" },
+        { "name": "Gel Manicure",              "duration": "60 min", "price": "$40" },
+        { "name": "Luxury Manicure",           "duration": "60 min", "price": "$45" },
+        { "name": "Polish Change",             "duration": "60 min", "price": "$15" },
+        { "name": "Nail Art (per nail)",       "duration": "60 min", "price": "$5+" }
+      ],
+      "Pedicure Services": [
+        { "name": "Classic Pedicure",          "duration": "60 min", "price": "$45" },
+        { "name": "Gel Pedicure",              "duration": "60 min", "price": "$55" },
+        { "name": "Luxury Pedicure",           "duration": "60 min", "price": "$65" },
+        { "name": "Express Pedicure",          "duration": "60 min", "price": "$35" }
+      ],
+      "Additional Services": [
+        { "name": "Paraffin Treatment",        "duration": "60 min", "price": "$15" },
+        { "name": "Callus Treatment",          "duration": "60 min", "price": "$15" },
+        { "name": "French Polish Add-On",      "duration": "60 min", "price": "$10" },
+        { "name": "Gel Removal",               "duration": "60 min", "price": "$15" }
+      ]
+    },
+  
+    "makeup": {
+      "Special Occasion Makeup": [
+        { "name": "Bridal Makeup",             "duration": "60 min", "price": "$125" },
+        { "name": "Special Event Makeup",      "duration": "60 min", "price": "$85"  },
+        { "name": "Prom/Homecoming",           "duration": "60 min", "price": "$75"  },
+        { "name": "Photo Shoot Makeup",        "duration": "60 min", "price": "$95"  }
+      ],
+      "Everyday Makeup": [
+        { "name": "Natural Makeup Application","duration": "60 min", "price": "$65"  },
+        { "name": "Day-to-Night Makeup",       "duration": "60 min", "price": "$75"  },
+        { "name": "Express Makeup",            "duration": "60 min", "price": "$45"  },
+        { "name": "Eyes Only",                 "duration": "60 min", "price": "$35"  }
+      ],
+      "Add-On Services": [
+        { "name": "False Lash Application",    "duration": "60 min", "price": "$20"  },
+        { "name": "Makeup Lesson",             "duration": "60 min", "price": "$95"  },
+        { "name": "Touch-Up Service",           "duration": "60 min", "price": "$35"  },
+        { "name": "Airbrush Makeup",           "duration": "60 min", "price": "$30"  }
+      ]
+    },
+  
+    "spa": {
+      "Massage Therapy": [
+        { "name": "Swedish Massage",           "duration": "60 min", "price": "$95/$135" },
+        { "name": "Deep Tissue Massage",       "duration": "60 min", "price": "$105/$145" },
+        { "name": "Hot Stone Massage",         "duration": "60 min", "price": "$125"      },
+        { "name": "Prenatal Massage",          "duration": "60 min", "price": "$95"       }
+      ],
+      "Body Treatments": [
+        { "name": "Body Scrub",                "duration": "60 min", "price": "$85"  },
+        { "name": "Body Wrap",                 "duration": "60 min", "price": "$95"  },
+        { "name": "Detox Treatment",           "duration": "60 min", "price": "$115" },
+        { "name": "Aromatherapy Treatment",    "duration": "60 min", "price": "$75"  }
+      ],
+      "Spa Packages": [
+        { "name": "Signature Spa Day",         "duration": "60 min", "price": "$245" },
+        { "name": "Couples Retreat",           "duration": "60 min", "price": "$375" },
+        { "name": "Bridal Package",            "duration": "60 min", "price": "$395" },
+        { "name": "Stress Relief Package",     "duration": "60 min", "price": "$225" }
+      ]
+    }
+  }
+  
